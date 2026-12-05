@@ -1,4 +1,4 @@
-# Apache Spark 4 & Databricks
+# Apache Spark 4 & Databricks ⚡
 
 
 ![Apache Spark](https://img.shields.io/badge/Apache_Spark-4.x-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
@@ -18,7 +18,7 @@
 
 ---
 
-## About This Repository
+## About This Repository 📘
 
 This repository documents my hands-on learning journey through the Udemy course **Databricks Certified Associate Developer for Apache Spark 4**, instructed by **Ansh Lamba**.
 
@@ -26,7 +26,7 @@ Rather than focusing only on API syntax, my objective was to understand how Apac
 
 Throughout this journey, I studied the underlying concepts, implemented practical examples, explored execution plans, and experimented with different optimization techniques.
 
-### My Engineering Approach
+### My Engineering Approach 🧭
 
 I focused on understanding four important dimensions:
 
@@ -39,7 +39,7 @@ This repository contains my personal notes, practical implementations, and code 
 
 ---
 
-## Learning Journey
+## Learning Journey 🛤️
 
 My learning progressed from distributed computing fundamentals to advanced Spark development and Lakehouse optimization.
 
@@ -58,7 +58,7 @@ flowchart TD
 
 ---
 
-## Technical Skills Developed
+## Technical Skills Developed 🧠
 
 | Domain | Concepts & Technologies |
 |---|---|
@@ -77,13 +77,13 @@ flowchart TD
 
 ---
 
-# Learning & Implementation Breakdown
+# Learning & Implementation Breakdown 🛠️
 
-## 01. Big Data, Hadoop & Distributed Computing
+## 01. Big Data, Hadoop & Distributed Computing 🌐
 
-**Objective:** Understand why distributed computing is necessary and how large-scale data processing systems operate.
+🎯 **Objective:** Understand why distributed computing is necessary and how large-scale data processing systems operate.
 
-**Concepts Covered**
+📚 **Concepts Covered**
 - Big Data characteristics: Volume, Velocity, Variety, Veracity and Value.
 - Structured, semi-structured and unstructured data.
 - Vertical scaling vs horizontal scaling.
@@ -91,19 +91,19 @@ flowchart TD
 - NameNode, DataNode, block storage, replication and fault tolerance.
 - MapReduce execution: Mapping, Combining, Partitioning, Shuffling, Sorting and Reducing.
 
-**Practical Understanding**
+🧪 **Practical Understanding**
 
 Traced the Word Count implementation through the MapReduce execution lifecycle and compared its processing model with Apache Spark.
 
-**Key Engineering Insight:** Understanding disk-based intermediate processing in MapReduce helps explain why Spark's DAG-based execution and in-memory capabilities are beneficial for iterative workloads.
+💡 **Key Engineering Insight:** Understanding disk-based intermediate processing in MapReduce helps explain why Spark's DAG-based execution and in-memory capabilities are beneficial for iterative workloads.
 
 ---
 
-## 02. Apache Spark Architecture & Internals
+## 02. Apache Spark Architecture & Internals 🏗️
 
-**Objective:** Understand how Spark applications are submitted, scheduled and executed across distributed resources.
+🎯 **Objective:** Understand how Spark applications are submitted, scheduled and executed across distributed resources.
 
-**Concepts Covered**
+📚 **Concepts Covered**
 - Driver, Cluster Manager, Worker Nodes and Executors.
 - DAG Scheduler and Task Scheduler.
 - SparkContext and SparkSession.
@@ -111,19 +111,19 @@ Traced the Word Count implementation through the MapReduce execution lifecycle a
 - Catalyst Optimizer and Tungsten execution engine.
 - Classic Spark architecture and Spark Connect.
 
-**Practical Understanding**
+🧪 **Practical Understanding**
 
 Studied the lifecycle of a Spark application, from submission and resource allocation to task execution and result collection.
 
-**Key Engineering Insight:** The Driver coordinates application execution, while Executors perform distributed computation and manage task-level processing.
+💡 **Key Engineering Insight:** The Driver coordinates application execution, while Executors perform distributed computation and manage task-level processing.
 
 ---
 
-## 03. Spark Execution Model & Core Components
+## 03. Spark Execution Model & Core Components ⚙️
 
-**Objective:** Understand how Spark transforms application code into distributed execution plans.
+🎯 **Objective:** Understand how Spark transforms application code into distributed execution plans.
 
-**Concepts Covered**
+📚 **Concepts Covered**
 - Transformations vs Actions.
 - Lazy Evaluation and Lineage.
 - Narrow vs Wide Dependencies.
@@ -132,20 +132,20 @@ Studied the lifecycle of a Spark application, from submission and resource alloc
 - Catalyst Optimizer: Analysis, Logical Optimization and Physical Planning.
 - Code Generation and execution plans.
 
-**Hands-on Implementation**
+💻 **Hands-on Implementation**
 - Examined execution plans using `explain()`.
 - Explored predicate pushdown and column pruning.
 - Observed job and stage execution through Spark UI.
 - Practised `spark-submit` and Spark configurations.
 - Compared `repartition()` and `coalesce()`.
 
-**Key Engineering Insight:** Understanding the physical execution plan is essential for identifying unnecessary shuffles, expensive operations and inefficient data processing patterns.
+💡 **Key Engineering Insight:** Understanding the physical execution plan is essential for identifying unnecessary shuffles, expensive operations and inefficient data processing patterns.
 
 ---
 
-## 04. PySpark DataFrame Development
+## 04. PySpark DataFrame Development 🐍
 
-**Objective:** Develop practical skills for building scalable data transformation pipelines.
+🎯 **Objective:** Develop practical skills for building scalable data transformation pipelines.
 
 | Area | Implementation |
 |---|---|
@@ -161,15 +161,15 @@ Studied the lifecycle of a Spark application, from submission and resource alloc
 | Semi-structured Data | Nested JSON, VARIANT and Explode |
 | Incremental Processing | Upserts, MERGE and Auto Loader |
 
-**Key Engineering Insight:** Prefer native Spark functions whenever possible because they provide better opportunities for query optimization than Python UDFs.
+💡 **Key Engineering Insight:** Prefer native Spark functions whenever possible because they provide better opportunities for query optimization than Python UDFs.
 
 ---
 
-## 05. Spark SQL & Advanced SQL Processing
+## 05. Spark SQL & Advanced SQL Processing 🗃️
 
-**Objective:** Develop SQL-based analytical and data engineering capabilities within Spark.
+🎯 **Objective:** Develop SQL-based analytical and data engineering capabilities within Spark.
 
-**Concepts Covered**
+📚 **Concepts Covered**
 - Temporary Views, Global Temporary Views and Permanent Tables.
 - Managed vs External Tables.
 - DDL and DML operations.
@@ -181,17 +181,17 @@ Studied the lifecycle of a Spark application, from submission and resource alloc
 - MERGE INTO and Partitioned Tables.
 - JDBC, Cloud Storage and Kafka connectivity.
 
-**Practical Understanding**
+🧪 **Practical Understanding**
 
 Implemented SQL queries and explored how Spark SQL and DataFrame operations use the same underlying optimization engine.
 
-**Key Engineering Insight:** Strong Spark SQL knowledge helps develop readable analytical transformations while leveraging Spark's distributed execution capabilities.
+💡 **Key Engineering Insight:** Strong Spark SQL knowledge helps develop readable analytical transformations while leveraging Spark's distributed execution capabilities.
 
 ---
 
-## 06. Spark Join Strategies
+## 06. Spark Join Strategies 🔗
 
-**Objective:** Understand join execution strategies and select appropriate approaches based on data characteristics.
+🎯 **Objective:** Understand join execution strategies and select appropriate approaches based on data characteristics.
 
 | Join Strategy | Execution Approach | Suitable Scenario |
 |---|---|---|
@@ -199,22 +199,22 @@ Implemented SQL queries and explored how Spark SQL and DataFrame operations use 
 | Sort-Merge Join | Shuffles and sorts both datasets before merging | Large datasets |
 | Shuffle Hash Join | Shuffles both datasets and builds a hash table per partition | Smaller side fits in partition-level memory |
 
-**Hands-on Implementation**
+💻 **Hands-on Implementation**
 - Explored different join strategies.
 - Applied broadcast and join hints.
 - Examined join execution plans.
 - Investigated null handling in join conditions.
 - Observed execution behaviour through Spark UI.
 
-**Key Engineering Insight:** Join optimization is not simply about selecting a join type. Dataset size, data distribution, memory availability and shuffle cost all influence the decision.
+💡 **Key Engineering Insight:** Join optimization is not simply about selecting a join type. Dataset size, data distribution, memory availability and shuffle cost all influence the decision.
 
 ---
 
-## 07. Spark Memory Management & Deployment
+## 07. Spark Memory Management & Deployment 🧮
 
-**Objective:** Understand resource utilization and troubleshoot memory-related execution failures.
+🎯 **Objective:** Understand resource utilization and troubleshoot memory-related execution failures.
 
-**Concepts Covered**
+📚 **Concepts Covered**
 - Executor Heap and Memory Overhead.
 - Off-Heap and PySpark Memory.
 - Unified Memory Management.
@@ -224,57 +224,57 @@ Implemented SQL queries and explored how Spark SQL and DataFrame operations use 
 - Client vs Cluster Deployment Modes.
 - Executor sizing and resource allocation.
 
-**Practical Understanding**
+🧪 **Practical Understanding**
 
 Studied executor memory calculations, memory allocation behaviour, spill scenarios and common causes of OOM failures.
 
-**Key Engineering Insight:** Increasing cluster memory is not always the correct solution. Data skew, oversized partitions, unnecessary caching and excessive collection to the Driver must also be investigated.
+💡 **Key Engineering Insight:** Increasing cluster memory is not always the correct solution. Data skew, oversized partitions, unnecessary caching and excessive collection to the Driver must also be investigated.
 
 ---
 
-## 08. Adaptive Query Execution (AQE)
+## 08. Adaptive Query Execution (AQE) 🚀
 
-**Objective:** Understand runtime query optimization using actual execution statistics.
+🎯 **Objective:** Understand runtime query optimization using actual execution statistics.
 
-**Concepts Covered**
+📚 **Concepts Covered**
 - Runtime Statistics and Adaptive Query Plans.
 - Shuffle Partition Coalescing.
 - Skew Join Optimization.
 - Sort-Merge to Broadcast Join Conversion.
 - Initial vs Final Physical Plans.
 
-**Hands-on Implementation**
+💻 **Hands-on Implementation**
 
 Examined `AdaptiveSparkPlan` and studied how Spark can modify execution strategies using runtime information.
 
-**Key Engineering Insight:** AQE improves execution efficiency by adapting query plans at runtime rather than relying exclusively on estimates made before execution.
+💡 **Key Engineering Insight:** AQE improves execution efficiency by adapting query plans at runtime rather than relying exclusively on estimates made before execution.
 
 ---
 
-## 09. Caching & Persistence
+## 09. Caching & Persistence 💾
 
-**Objective:** Understand how intermediate datasets can be reused efficiently.
+🎯 **Objective:** Understand how intermediate datasets can be reused efficiently.
 
-**Concepts Covered**
+📚 **Concepts Covered**
 - `cache()`, `persist()` and `unpersist()`.
 - Storage Levels.
 - Lazy Cache Materialization.
 - Execution and Storage Memory Interaction.
 - Spark Cache vs Databricks Disk Cache.
 
-**Practical Understanding**
+🧪 **Practical Understanding**
 
 Explored caching behaviour, storage levels and the impact of reusing intermediate DataFrames.
 
-**Key Engineering Insight:** Cache expensive datasets only when repeated operations justify the storage cost. Release cached resources when they are no longer required.
+💡 **Key Engineering Insight:** Cache expensive datasets only when repeated operations justify the storage cost. Release cached resources when they are no longer required.
 
 ---
 
-## 10. Partitioning & Partition Pruning
+## 10. Partitioning & Partition Pruning 📂
 
-**Objective:** Understand how physical data organization reduces unnecessary data scanning.
+🎯 **Objective:** Understand how physical data organization reduces unnecessary data scanning.
 
-**Concepts Covered**
+📚 **Concepts Covered**
 - Data Partitioning.
 - Static Partition Pruning.
 - Dynamic Partition Pruning.
@@ -282,19 +282,19 @@ Explored caching behaviour, storage levels and the impact of reusing intermediat
 - MSCK REPAIR TABLE.
 - Partition Cardinality and File Organization.
 
-**Practical Understanding**
+🧪 **Practical Understanding**
 
 Created partitioned datasets and examined how filters reduce the number of partitions and files processed during query execution.
 
-**Key Engineering Insight:** Partitioning should be driven by query access patterns and data cardinality. Excessive partitioning can introduce small-file problems and additional metadata overhead.
+💡 **Key Engineering Insight:** Partitioning should be driven by query access patterns and data cardinality. Excessive partitioning can introduce small-file problems and additional metadata overhead.
 
 ---
 
-## 11. Data Skew, Salting & Shared Variables
+## 11. Data Skew, Salting & Shared Variables ⚖️
 
-**Objective:** Identify and address uneven workload distribution in distributed processing.
+🎯 **Objective:** Identify and address uneven workload distribution in distributed processing.
 
-**Concepts Covered**
+📚 **Concepts Covered**
 - Data Skew and Uneven Partition Distribution.
 - Salting in Aggregations.
 - Salting in Join Operations.
@@ -303,22 +303,22 @@ Created partitioned datasets and examined how filters reduce the number of parti
 - SQL Hints.
 - DataFrame Observation using `observe()`.
 
-**Practical Implementation**
+🛠️ **Practical Implementation**
 - Applied two-stage salted aggregations.
 - Explored salted join techniques.
 - Studied broadcast variable usage.
 - Investigated accumulator behaviour during task execution.
 - Explored runtime metric collection.
 
-**Key Engineering Insight:** A distributed workload can still perform poorly when a few partitions contain disproportionately large amounts of data. Skew mitigation helps distribute computational work more evenly.
+💡 **Key Engineering Insight:** A distributed workload can still perform poorly when a few partitions contain disproportionately large amounts of data. Skew mitigation helps distribute computational work more evenly.
 
 ---
 
-## 12. Garbage Collection & Bucketing
+## 12. Garbage Collection & Bucketing ♻️
 
-**Objective:** Understand JVM memory behaviour and alternative data organization techniques.
+🎯 **Objective:** Understand JVM memory behaviour and alternative data organization techniques.
 
-**Concepts Covered**
+📚 **Concepts Covered**
 - JVM Memory Generations.
 - Garbage Collection Lifecycle.
 - G1 Garbage Collector.
@@ -326,19 +326,19 @@ Created partitioned datasets and examined how filters reduce the number of parti
 - Bucketed Tables.
 - Bucketing for Join Optimization.
 
-**Practical Understanding**
+🧪 **Practical Understanding**
 
 Studied GC-related performance issues and explored how bucketing can improve repeated joins under suitable execution conditions.
 
-**Key Engineering Insight:** Garbage collection overhead and unnecessary object creation can affect executor performance. Bucketing can trade additional write-time organization for potential read-time benefits.
+💡 **Key Engineering Insight:** Garbage collection overhead and unnecessary object creation can affect executor performance. Bucketing can trade additional write-time organization for potential read-time benefits.
 
 ---
 
-## 13. Structured Streaming
+## 13. Structured Streaming 🌊
 
-**Objective:** Understand continuous and incremental data processing using Spark's streaming engine.
+🎯 **Objective:** Understand continuous and incremental data processing using Spark's streaming engine.
 
-**Concepts Covered**
+📚 **Concepts Covered**
 - Unbounded Table Processing Model.
 - Stateless vs Stateful Operations.
 - Event Time vs Processing Time.
@@ -349,7 +349,7 @@ Studied GC-related performance issues and explored how bucketing can improve rep
 - Tumbling, Sliding and Session Windows.
 - foreachBatch Processing.
 
-**Hands-on Implementation**
+💻 **Hands-on Implementation**
 - Configured streaming queries and checkpoints.
 - Implemented custom processing using `foreachBatch`.
 - Explored different trigger configurations.
@@ -357,15 +357,15 @@ Studied GC-related performance issues and explored how bucketing can improve rep
 - Studied watermark-based late-data handling.
 - Explored file-based streaming and source processing.
 
-**Key Engineering Insight:** Reliable streaming requires careful consideration of checkpointing, state management, replayability, delivery guarantees and idempotent sink operations.
+💡 **Key Engineering Insight:** Reliable streaming requires careful consideration of checkpointing, state management, replayability, delivery guarantees and idempotent sink operations.
 
 ---
 
-## 14. Spark Connect & Databricks Connect
+## 14. Spark Connect & Databricks Connect 🔌
 
-**Objective:** Understand the client-server architecture introduced by Spark Connect.
+🎯 **Objective:** Understand the client-server architecture introduced by Spark Connect.
 
-**Concepts Covered**
+📚 **Concepts Covered**
 - Spark Connect Architecture.
 - Client-Server Communication.
 - gRPC Protocol.
@@ -375,19 +375,19 @@ Studied GC-related performance issues and explored how bucketing can improve rep
 - Databricks Connect.
 - Differences between Classic Spark and Spark Connect.
 
-**Practical Understanding**
+🧪 **Practical Understanding**
 
 Created Spark Connect sessions and explored remote Spark execution, including its integration with Databricks.
 
-**Key Engineering Insight:** Separating the client from the Spark server provides a more flexible development architecture and reduces the need for direct access to Spark internals.
+💡 **Key Engineering Insight:** Separating the client from the Spark server provides a more flexible development architecture and reduces the need for direct access to Spark internals.
 
 ---
 
-## 15. Pandas API on Spark & Pandas UDFs
+## 15. Pandas API on Spark & Pandas UDFs 🐼
 
-**Objective:** Understand how pandas-based programming can be applied to distributed datasets.
+🎯 **Objective:** Understand how pandas-based programming can be applied to distributed datasets.
 
-**Concepts Covered**
+📚 **Concepts Covered**
 - Pandas API on Spark.
 - Pandas UDFs.
 - Apache Arrow.
@@ -397,19 +397,19 @@ Created Spark Connect sessions and explored remote Spark execution, including it
 - `applyInPandas()`.
 - `mapInPandas()`.
 
-**Practical Understanding**
+🧪 **Practical Understanding**
 
 Implemented vectorized processing patterns and explored different Pandas UDF execution models.
 
-**Key Engineering Insight:** Apache Arrow enables efficient columnar data transfer between JVM and Python processes. However, grouped operations such as `applyInPandas()` require careful memory management, particularly for large groups.
+💡 **Key Engineering Insight:** Apache Arrow enables efficient columnar data transfer between JVM and Python processes. However, grouped operations such as `applyInPandas()` require careful memory management, particularly for large groups.
 
 ---
 
-## 16. Delta Lake & Lakehouse Optimization
+## 16. Delta Lake & Lakehouse Optimization 🏞️
 
-**Objective:** Understand reliable data storage, transaction management and physical data optimization.
+🎯 **Objective:** Understand reliable data storage, transaction management and physical data optimization.
 
-**Concepts Covered**
+📚 **Concepts Covered**
 - Delta Transaction Log.
 - ACID Transactions.
 - Time Travel.
@@ -424,15 +424,15 @@ Implemented vectorized processing patterns and explored different Pandas UDF exe
 - Bloom Filter Indexes.
 - Generated Columns.
 
-**Practical Understanding**
+🧪 **Practical Understanding**
 
 Explored Delta Lake storage behaviour, incremental data modifications, file-level optimization and different data organization techniques.
 
-**Key Engineering Insight:** Efficient Lakehouse design requires balancing ingestion patterns, query access patterns, file sizes, data layout and maintenance operations.
+💡 **Key Engineering Insight:** Efficient Lakehouse design requires balancing ingestion patterns, query access patterns, file sizes, data layout and maintenance operations.
 
 ---
 
-# Engineering & Architecture Understanding
+# Engineering & Architecture Understanding 🏛️
 
 Beyond learning individual Spark APIs, I focused on understanding the engineering decisions behind distributed data processing.
 
@@ -481,7 +481,7 @@ I focused on understanding when and why to use:
 
 ---
 
-# Hands-on Implementation
+# Hands-on Implementation 💻
 
 This repository is intended to be more than a collection of theoretical notes.
 
@@ -570,7 +570,7 @@ These examples illustrate selected implementation patterns. Additional exercises
 
 ---
 
-# Performance Troubleshooting & Optimization
+# Performance Troubleshooting & Optimization 🔍
 
 An important part of my learning was understanding how to approach performance issues systematically.
 
@@ -585,11 +585,11 @@ An important part of my learning was understanding how to approach performance i
 | High GC overhead | Investigate object creation, caching and executor sizing |
 | Inefficient joins | Examine physical plans and join strategies |
 
-**My approach:** Understand the execution plan first, identify the actual bottleneck, evaluate the available optimization techniques, and validate the improvement through execution metrics.
+🧭 **My approach:** Understand the execution plan first, identify the actual bottleneck, evaluate the available optimization techniques, and validate the improvement through execution metrics.
 
 ---
 
-# Technology Stack
+# Technology Stack 🧰
 
 | Technology | Purpose |
 |---|---|
@@ -607,7 +607,7 @@ An important part of my learning was understanding how to approach performance i
 
 ---
 
-# Learning Outcomes
+# Learning Outcomes 🎯
 
 After completing this learning journey, I have developed practical and conceptual understanding of:
 
