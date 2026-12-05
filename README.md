@@ -1,5 +1,5 @@
 
-<div align="center">
+
 
 ![Apache Spark](https://img.shields.io/badge/Apache_Spark-4.x-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
 ![PySpark](https://img.shields.io/badge/PySpark-Development-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
@@ -15,18 +15,6 @@
 ![Hadoop](https://img.shields.io/badge/Apache_Hadoop-Distributed_Storage-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)
 ![GitHub](https://img.shields.io/badge/GitHub-Version_Control-181717?style=for-the-badge&logo=github&logoColor=white)
 
-# Apache Spark 4 & Databricks
-### Hands-on Learning & Engineering Portfolio
-
-**Understanding distributed computing, developing scalable data pipelines, optimizing Spark workloads, and designing modern Lakehouse solutions.**
-
-[Learning Journey](#-learning-journey) •
-[Technical Skills](#-technical-skills-developed) •
-[Engineering Concepts](#-engineering--architecture-understanding) •
-[Hands-on Practice](#-hands-on-implementation) •
-[Repository Structure](#-repository-structure)
-
-</div>
 
 ---
 
